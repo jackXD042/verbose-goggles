@@ -14,8 +14,6 @@ jobs:
 
       - name: Setup Geode CLI & SDK
         uses: geode-sdk/setup-geode@v2
-        with:
-          gd: "2.2091"
 
       - name: Build mod
         run: geode build
